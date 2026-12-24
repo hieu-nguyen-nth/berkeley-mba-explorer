@@ -20,3 +20,6 @@ generated_images/
 *.zip
 # Private review-only photos: include only explicitly licensed replacements before publishing.
 src/images/real/
+
+# Local Vercel project linkage and environment metadata
+.vercel/

@@ -75,6 +75,10 @@ python3 -m http.server 8765 --bind 127.0.0.1 --directory dist
 
 Open http://127.0.0.1:8765/. Stop the server with Ctrl+C. Tests cover reference integrity, representative weeks, matching, partial/empty inputs, all ten career-club suggestions, affinity access, state/bookmarks and photo quality/license gating. [QA notes](QA.md) separate automated evidence from manual walkthroughs and untested cases.
 
+## Deployment (Vercel)
+
+Import this repository into Vercel with the default root directory and the **Other** framework preset. The checked-in [vercel.json](vercel.json) skips dependency installation, runs the model tests, rebuilds and verifies the rights-cleared HTML, and serves only the `demo/` directory. No environment variables, database, or server functions are required. The static app uses hash navigation and browser-local storage. Do not deploy the private reference build or the `src/images/real/` directory.
+
 ## Repository guide
 
 | Area | Contents |
