@@ -1,0 +1,22 @@
+# Local state, credentials and generated outputs (never commit).
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.log
+.DS_Store
+.openai/
+.codex/
+node_modules/
+dist/
+outputs/
+work/
+private/
+feedback/
+submissions/
+generated_images/
+*.zip
+# Private review-only photos: include only explicitly licensed replacements before publishing.
+src/images/real/

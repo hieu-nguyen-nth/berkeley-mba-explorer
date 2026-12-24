@@ -1,0 +1,21 @@
+const fs=require("node:fs"),path=require("node:path");
+const root=__dirname,src=path.join(root,"src"),dist=path.join(root,"dist");
+const read=f=>fs.readFileSync(path.join(src,f),"utf8");
+const b64=f=>fs.readFileSync(path.join(src,"fonts",f)).toString("base64");
+const fonts=`@font-face{font-family:Barlow;src:url(data:font/ttf;base64,${b64("Barlow-Bold.ttf")}) format("truetype");font-style:normal;font-weight:700 900;font-display:swap;}@font-face{font-family:Inter;src:url(data:font/woff2;base64,${b64("InterVariable.woff2")}) format("woff2");font-style:normal;font-weight:100 900;font-display:swap;}\n`;
+// Local references are never bundled in the public demo. Licensed photos are hash-pinned.
+const publicOnly=process.argv.includes("--public");
+const demo=process.argv.includes("--demo");
+if(demo&&!publicOnly)throw new Error("Use --public --demo to produce the shareable HTML.");
+const content=require("./src/content");
+const {selectPhotoAssets}=require("./src/photo-assets");
+const {assets,rejected}=selectPhotoAssets(path.join(src,"images"),content,{publicOnly});
+for(const item of rejected)console.warn("Photo skipped: "+item.file+" ("+item.reason+")");
+const photos=":root{"+assets.map(({key,mime,bytes})=>"--photo-"+key+":url(data:"+mime+";base64,"+bytes.toString("base64")+")").join(";")+"}\n";
+const credits=Object.fromEntries(assets.map(({key,credit})=>[key,credit]));
+const script="const EMBEDDED_PHOTO_CREDITS = "+JSON.stringify(credits)+";\n"+["icons.js","content.js","model.js","app.js"].map(read).join("\n;\n");
+const licenses=[fs.readFileSync(path.join(root,"THIRD_PARTY_NOTICES.md"),"utf8"),read("fonts/barlow-OFL.txt"),read("fonts/inter-OFL.txt")].join("\n\n");
+const html=read("template.html").replace("/*__STYLE__*/",()=>fonts+photos+read("style.css")).replace("/*__SCRIPT__*/",()=>script.replace(/<\/script/gi,"<\\/script")).replace("</body>",()=>'<script type="text/plain" id="third-party-licenses">'+licenses.replace(/<\/script/gi,"<\\/script")+'</script>\n</body>');
+const target=demo?path.join(root,"demo","index.html"):path.join(dist,"index.html");
+fs.mkdirSync(path.dirname(target),{recursive:true});fs.writeFileSync(target,html);
+console.log("Built "+target+" ("+Buffer.byteLength(html)+" bytes; "+assets.length+" approved photos; "+(publicOnly?"public":"local review")+")");
