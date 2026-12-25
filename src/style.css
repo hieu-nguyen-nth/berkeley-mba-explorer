@@ -190,3 +190,22 @@ hr{border:0;border-top:1px solid var(--line);margin:14px 0}
 @media(max-width:760px){.week-grid{grid-template-columns:1fr;overflow-x:visible}.day-col{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:35px repeat(2,108px)}.activity{padding:9px}.club-grid{grid-template-columns:1fr}.map-layout{grid-template-columns:1fr}.affinity-strip{flex-direction:column}.resource-grid{grid-template-columns:1fr}.opp-photo{height:137px}.map-pin{font-size:.7rem;padding:5px}.map-pin .icon{width:14px;height:14px}.schematic-map{height:260px}.map-water-label{font-size:.56rem}.explore-tabs{gap:6px}.explore-tabs .btn{font-size:.76rem;padding:9px}}
 
 @media(max-width:760px){.map-detail .location-list{max-height:360px}.street-map{height:300px}.map-place .opp-photo{height:160px}.explore-tabs{flex-wrap:wrap}}
+
+/* Curated sources: same card system as journeys, with clear access and media metadata. */
+.learning-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.resource-card{border:1px solid var(--line);border-radius:10px;background:#fff;display:flex;flex-direction:column;gap:9px;padding:17px;min-width:0}
+.resource-card h3{color:var(--blue);font-size:1.08rem;line-height:1.3;margin:0}
+.resource-card p{font-size:.86rem;line-height:1.55;color:var(--gray);margin:0}
+.resource-detail{font-size:.75rem;color:var(--gray);line-height:1.45}
+.resource-action{margin-top:auto;padding-top:4px;font-size:.84rem;font-weight:600}
+.resource-action .icon,.club-recording .icon{width:15px;height:15px}
+.detail-resources{display:grid;gap:8px;margin:15px 0}
+.compact-resource{padding:13px;gap:6px}.compact-resource h3{margin:0}
+.club-recording{display:grid;gap:4px;margin-top:9px;padding-top:9px;border-top:1px solid var(--line)}
+.club-recording span{font-size:.72rem;line-height:1.4}
+.world-card{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:10px;background:#fff;overflow:hidden}
+.world-card .persona-card{height:100%;border:0;border-radius:0;display:flex;flex-direction:column;align-items:flex-start;gap:10px}
+.world-card .opp-photo{height:150px}
+.world-credit{padding:4px 16px 12px}
+@media(max-width:900px){.learning-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.learning-grid{grid-template-columns:1fr}.world-card .opp-photo{height:175px}}

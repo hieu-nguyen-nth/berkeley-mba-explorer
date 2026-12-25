@@ -1,14 +1,25 @@
 # Asset register
 
-Use photographs only when they are real, relevant, sufficiently sharp, attributed and appropriate to the context. The public demo contains only the four separately verified Wikimedia Commons images below. Each is resized by the image provider and may be cropped in display; credit and CC BY-SA 3.0 link are shown in the UI, and the individual image remains under that license. Copyright remains with each rights holder. All other assets are pixel icons for the public build.
+Use photographs only when they are real, relevant, sufficiently sharp, attributed and appropriate to the context. The public demo contains only the 15 separately verified Wikimedia Commons images below. Each is resized by the image provider and may be cropped in display; credit and CC BY-SA 3.0 link are shown in the UI, and the individual image remains under that license. Copyright remains with each rights holder. All other assets are pixel icons for the public build.
 
 ## Public licensed photos
 
 | ID | Subject | Creator / source | Dimensions | License |
 |---|---|---|---|---|
+| campus | Haas campus courtyard and walkways (2009) | [BrokenSphere / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Haas_School_of_Business_interior.JPG) | 1000 × 750 | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) |
+| classroom | Haas Innovation Lab (2017; not an MBA core class) | [JeshuaKJohn / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Innovation_Lab.jpg) | 1000 × 750 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | courtyard | Haas central courtyard (2005; historical campus view) | [BrokenSphere / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Haas_School_of_Business_central_courtyard.JPG) | 1024 × 768 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
 | doe | North Reading Room, Doe Library (2009) | [BrokenSphere / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Doe_Memorial_Library_North_Reading_Room_1.JPG) | 1536 × 1152 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| ferry | Ferry Plaza Farmers Market, San Francisco | [Daderot / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Farmer%27s_Market_at_the_Ferry_Building_-_San_Francisco,_CA_-_DSC03586.JPG) | 1000 × 666 | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| festival | Hardly Strictly Bluegrass festival (2009) | [Btwashburn56 / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hardly_Strictly_Bluegrass_2009.jpg) | 1000 × 750 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | ggpark | Conservatory of Flowers, Golden Gate Park (2005) | [Markus Laber (Impulse) / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:San_Francisco_Golden_Gate_Park_Conservatory_of_Flowers.jpg) | 1536 × 1024 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| google | Google Gradient Canopy campus (2025) | [GualdimG / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Google%C2%B4s_Gradient_Canopy,_Mountain_View,_California_14.jpg) | 1000 × 750 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| hills | Nimitz Way, Tilden Regional Park (2015; Berkeley Hills) | [Ijon / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nimitz_Way_trail_9.JPG) | 1000 × 750 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| landsend | Lands End coastal trail, San Francisco | [Another Believer / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lands_End_Park,_coastal_trail,_SF.jpg) | 1000 × 750 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| mission | Mission Dolores Park, San Francisco | [Travel Coffee Book / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mission_Dolores_Park,_San_Francisco.jpg) | 1000 × 645 | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| napa | Oxbow Public Market, Napa | [Daderot / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Oxbow_Public_Market_-_Napa,_California_-_DSC03198.JPG) | 1000 × 666 | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| sanjose | San Pedro Square Market, San Jose (2012) | [S.P.U.R. / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:San_Pedro_Square_Market_1.1.jpg) | 1000 × 670 | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) |
+| techweek | SF Game Developers Conference (2017; not Tech Week) | [Official GDC / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Game_Developers_Conference_2017_General_04.jpg) | 1000 × 666 | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) |
 | telegraph | Telegraph Avenue (2010; historical street view) | [BrokenSphere / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Telegraph_Ave.,_Berkeley_looking_north_1.JPG) | 1024 × 768 | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
 
 Approved SHA-256 hashes are recorded in src/content.js. The build checks them before embedding the images. Historical photos are captioned with their dates; they are not present-day venue claims.
@@ -36,4 +47,4 @@ These credited photos are not included in the public repository or demo. Their r
 | techweek | SF Tech Week gathering · event reference | [DevTools Community Night / Luma](https://luma.com/hb-sf-tech-week) | 1024 × 595 | Permission/license unverified; local only |
 | telegraph | Telegraph Avenue | [BART / BARTable](https://bartable.bart.gov/featured/bartable-walk-downtown-berkeley-rockridge) | 1024 × 576 | Permission/license unverified; local only |
 
-Freehouse and similar activities use the pixel-icon fallback when a suitable high-resolution source is unavailable.
+Freehouse, Chou Hall bookable rooms and private social events use the pixel-icon fallback in public when a suitable, rights-cleared photo is unavailable. Historical classroom, campus, industry-event and trail reference photos are always captioned to avoid suggesting that they depict the exact activity.

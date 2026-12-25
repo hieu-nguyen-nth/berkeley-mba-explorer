@@ -1,5 +1,11 @@
 # Changelog
 
+## Photo and resource discovery update
+- Expanded the public image allowlist from 4 to 15 reviewed, hash-pinned photographs. Photos appear on home, experiences, trips and mapped places; historical/contextual subjects are captioned. Icons remain for unverified or private event images.
+- Added 31 curated Haas/UC Berkeley resources, including recorded student and career panels, podcasts, pre-arrival webinars and visit/registration options. Search and filter by topic; show relevant resources in personas, club cards and experience details.
+- Added resource data validation and retained public build verification and photo quality floor. No user accounts or analytics added.
+
+
 ## v0.2.1 — public repository handoff
 - Replaced 256px thumbnails with sharp, credited real images; Freehouse/Bar of the Week use icons where an appropriate high-resolution photo was unavailable.
 - Added 1,000 × 540 minimum photo dimensions, public license allowlist and hash validation; four Creative Commons photographs in the public HTML demo.

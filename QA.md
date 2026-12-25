@@ -19,3 +19,7 @@
 - Local build has 16 high-resolution credited reference images; public build has four separately licensed, hash-pinned Commons images and icon fallbacks. Freehouse uses an icon. Source credits do not imply permission for other local images.
 - No real-user testing or centrally measured product outcomes: proposed pilot thresholds and metrics are defined in the PRD.
 - Browser review after refresh confirmed the study-lounge photo renders sharply at its new 1536px source resolution; the Freehouse card uses the no-photo fallback. The public demo audit verifies the four embedded image byte hashes and no other raster image payloads.
+
+**Photo/resource update:** 15 public photos meet the minimum dimensions and match their approved hashes; 31 curated resources have unique IDs, validated link fields and valid persona/club/experience references. The automated suite now has 12 passing tests.
+
+Browser walkthrough (public build): confirmed embedded images on home and trips, resource topic and text filtering, product-persona recordings, core activity photo and detail resources, and finance club recommendation changes.

@@ -18,9 +18,10 @@ The MVP requirements trace back to the [PRD](PRD.md) and [journey](JOURNEY.md). 
 | P08 | Feedback (P0) | Capture perceived usefulness and discovery of unfamiliar opportunities. | Optional rating/question and feedback route; no mandatory identity or account. |
 | P09 | Contribution workflow (P1) | Gather student suggestions and experience submissions with consent. | A simple form (external or integrated) captures relevant input; curator approves publication. |
 | P10 | Enhanced discovery (P1; prototype included) | Persona- and interest-linked career clubs, affinity/community options, events, trip discovery, map and bookmarks. | All personas have relevant career recommendations and all affinity clubs remain available; search/filter clubs and experiences, view relevant source links and maps; real photos or pixel-icon fallback. |
+| P12 | Contextual resource discovery (P1; implemented) | Help prospective and admitted students learn further through official recordings, podcasts, visits, pre-arrival guidance and event/club pages. | Search/filter by topic; see relevant resources on persona journeys and experience details, with explicit media/action, collection section and access caveats. |
 | P11 | Discovery trail (P1; prototype included) | Lightweight gamification via a pixel-bear guide and personal discovery milestones. | Recognize exploration across paths and experiences; no competitive scores, locked content or required completion. |
 
-**Implementation status:** P01–P07 and P10–P11 are implemented in the prototype. P08 is a local feedback/export flow, not centralized measurement. P09 is deferred until a consent-aware submission and review process is defined.
+**Implementation status:** P01–P07 and P10–P12 are implemented in the prototype. P08 is a local feedback/export flow, not centralized measurement. P09 is deferred until a consent-aware submission and review process is defined.
 
 **Later:** detailed subsequent semesters, individual schedule planning, cloud accounts and cross-device saved plans, calendar synchronization, live event aggregation, richer recommendation logic, and permissioned named outreach/analytics.
 
@@ -30,7 +31,7 @@ Keep the first version lightweight: a browser-local, dependency-free prototype. 
 
 | ID | System function | Requirement |
 |---|---|---|
-| S01 | Content model | Maintain a reusable structured dataset with stable IDs linking personas, interests, phases, representative weeks/activities, opportunities, clubs, trip groups, locations and photo attribution records. One opportunity can be referenced from multiple journeys. |
+| S01 | Content model | Maintain a reusable structured dataset with stable IDs linking personas, interests, phases, representative weeks/activities, opportunities, clubs, trip groups, locations, curated resources and photo attribution records. One opportunity can be referenced from multiple journeys. |
 | S02 | Persona recommendation | Map selected interests to relevant existing personas using transparent matching. Support multiple selections, partial/empty responses, ties and no matches; fallback to browsing all. No AI or external model required for MVP. |
 | S03 | Journey and calendar rendering | Display ordered phases and corresponding sample weeks using shared academic anchors and persona-specific activity blocks; calendar items can link to opportunity detail. Handle missing phases and incomplete examples gracefully. |
 | S04 | Opportunity retrieval | Support browsing and linking by persona, interest, category, ecosystem and relevant season; display source, timing/provenance and missing information clearly. Match professional clubs by persona and interests, never infer affinity identities. Link places without assuming fixed event venues. |
@@ -48,6 +49,7 @@ Keep the first version lightweight: a browser-local, dependency-free prototype. 
 - **Calendar activity:** day/time or approximate period, category, description, cadence (weekly, occasional or seasonal), optional linked opportunity, example/verified status.
 - **Opportunity:** ID, title, short description, ecosystem, tags, season/timing, source/verification, essential access or cost caveats if known.
 - **Club:** ID, category, name, interests, related career personas, official URL; affinity access independent of identity.
+- **Resource:** ID, title, topic, format, benefit, URL, collection section, access and related persona/experience/club IDs.
 - **Place / photograph:** reference location and approximate coordinates, related opportunities, photo subject, source credit and reuse/license status.
 - **Preference/session:** optional selected interests and last viewed persona; anonymous, resettable.
 

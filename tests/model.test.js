@@ -121,3 +121,26 @@ test("low-resolution, uncredited and hash-mismatched photos cannot enter public 
     assert.ok(publicBuild.rejected.some(r=>r.reason.includes("no approved credit")));
   } finally {fs.rmSync(dir,{recursive:true,force:true});}
 });
+
+test("curated resources are discoverable and use stable valid references",()=>{
+  const ids=new Set(data.resources.map(r=>r.id));
+  assert.equal(ids.size,data.resources.length);
+  for(const r of data.resources){
+    assert.ok(r.title&&r.topic&&r.kind&&r.description&&r.where&&r.access);
+    assert.match(r.url,/^https:\/\//);
+  }
+  for(const p of data.personas){
+    assert.ok(data.personaResources[p.id]?.length>=3,p.id);
+  }
+  for(const [mapping,valid] of [
+    [data.personaResources,new Set(data.personas.map(p=>p.id))],
+    [data.experienceResources,new Set(data.opportunities.map(o=>o.id))],
+    [data.clubResources,new Set(data.clubs.map(c=>c.id))]
+  ])for(const [id,refs] of Object.entries(mapping)){
+    assert.ok(valid.has(id),id);
+    for(const ref of refs)assert.ok(ids.has(ref),ref);
+  }
+  assert.ok(data.resources.some(r=>r.kind==="Watch"&&r.url===data.sources.recordings));
+  assert.ok(data.resources.some(r=>r.url===data.sources.bio&&r.kind==="Watch"));
+  assert.ok(data.resources.some(r=>r.kind==="Listen"));
+});

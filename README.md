@@ -25,15 +25,15 @@ Research combines Haas employment/class data, GMAC candidate research, MBA stude
 | Fragmented discovery and competing time demands | Shared academic anchors, distinctive professional work and personal/social time; bookmarks, anonymous device-local resume, optional milestones. | Return continuity, perceived usefulness and realistic expectations. |
 | Unknown access and privacy concerns | Source-linked pages, illustrative/historical labels and access notes; no account, sensitive data entry, or mandatory onboarding. | Users know what is directional vs. official and how to investigate further. |
 
-**Scope:** 10 personas, 6 phase views, 20 representative class weeks, 52 linked experiences, 30 clubs, 14 map locations and 11 regional trip ideas. No live calendar, exact future event dates, individual schedules, backend, accounts or predictive recruiting claims. [Product/system requirements with acceptance criteria](docs/REQUIREMENTS.md) · [User journey and sample weeks](docs/JOURNEY.md).
+**Scope:** 10 personas, 6 phase views, 20 representative class weeks, 52 linked experiences, 30 clubs, 14 map locations, 11 regional trip ideas and 31 curated official resources. No live calendar, exact future event dates, individual schedules, backend, accounts or predictive recruiting claims. [Product/system requirements with acceptance criteria](docs/REQUIREMENTS.md) · [User journey and sample weeks](docs/JOURNEY.md).
 
 ## Try the prototype
 
 1. Open [demo/index.html](demo/index.html) on GitHub, use **Download raw file**, and open the saved HTML in a current browser.
 2. Explore interests (or skip), pick one or more personas, compare Fall A and B, and click an activity block.
-3. Discover relevant career clubs, social or affinity clubs and Bay Area trips; bookmark, revisit and share optional feedback locally.
+3. Discover relevant career clubs, social or affinity clubs and Bay Area trips; find official webinars, podcasts and student stories linked to your path. Bookmark, revisit and share optional feedback locally.
 
-The demo is self-contained: no install, API key, account, network or model inference is required for core navigation. External source links and the optional interactive street map need internet. Browser file-URL storage behavior varies; use the local server below for reliable same-device state. The public HTML has four verified Creative Commons images plus pixel icons; unlicensed private-review photos are excluded. This is a downloadable demo, not a hosted application.
+The demo is self-contained: no install, API key, account, network or model inference is required for core navigation. External source links and the optional interactive street map need internet. Browser file-URL storage behavior varies; use the local server below for reliable same-device state. The public HTML embeds 15 verified Creative Commons or CC0 photographs; pixel icons fill gaps where appropriate. Unlicensed private-review photos are excluded. The repository also includes a Vercel configuration for the same static public build.
 
 ## Success metrics and validation
 
