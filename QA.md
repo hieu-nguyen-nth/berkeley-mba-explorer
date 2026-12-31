@@ -26,3 +26,5 @@ Browser walkthrough (public build): confirmed embedded images on home and trips,
 
 ## Calendar correction
 - All 12 automated tests pass. Each of the 20 persona/phase weeks contains 35 blocks; eight protected Monday–Thursday core sessions and explicit homework on both weekend days. Every persona-specific overlay is verified in a valid flexible period. Public build still contains 15 licensed, hash-verified photos.
+
+- Evening correction: tested all 20 calendars for Monday focus, Tuesday speakers, one Wednesday monthly community example, Thursday optional BOTW, and Friday free; protected shared evening slots from persona overlays.

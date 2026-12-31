@@ -39,8 +39,21 @@ test("all 20 sample weeks have five daily periods, protected core sessions and w
         const [day,period]=slot.split("-").map(Number);
         assert.ok(day>=0&&day<7&&period>=0&&period<5);
         assert.ok(!(day<4&&[0,2].includes(period)),"persona overlays must not replace core classes");
+        assert.ok(!(day>=1&&day<=4&&period===4),"persona overlays must not replace shared evening rhythm");
         assert.equal(week[day][period].title,overlay.title,"all persona overlays retained");
       }
+    }
+    // Both terms share Tuesday speakers, optional Thursday BOTW and a free Friday evening.
+    for(const [week,community] of [[a,"story-salon"],[b,"cf"]]){
+      assert.ok(week[0][4].personalized,p.id+" Monday industry / social focus");
+      assert.equal(week[1][4].opportunity,"speaker-series");
+      assert.equal(week[2][4].opportunity,community);
+      assert.match(week[2][4].title,/monthly/);
+      assert.equal(week[3][4].opportunity,"botw");
+      assert.equal(week[4][4].category,"rest");
+      assert.equal(week[4][4].opportunity,"outdoors");
+      assert.equal(week.flat().filter(x=>["story-salon","cf","affinity-event"].includes(x.opportunity)).length,1);
+      assert.equal(week.flat().filter(x=>x.opportunity==="speaker-series").length,1);
     }
     assert.notDeepEqual(a,b);assert.equal(m.week(p.id,"winter"),null);
     for(const phase of data.phases) assert.ok(m.relevant(p.id,phase.id).length>0);

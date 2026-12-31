@@ -332,14 +332,15 @@ const CONTENT = (() => {
     op("coaching","Career coaching & peer advising","Haas","career","Throughout fall","Use CMG coaching to clarify goals, refine career stories, and learn from peers and alumni.","Especially valuable if you're changing industry, function or geography.",S.career,"Coaching and recruiting systems generally require enrolled-student access."),
     op("coffee","Coffee chats and alumni connections","Haas","career","Throughout fall","Informational chats with classmates, alumni and company representatives help uncover roles and company cultures.","Practice U.S. networking norms, ask genuine questions and follow up without treating every conversation as an interview.",S.cmg,"Illustrative activity; employer-specific networking etiquette and access vary."),
     op("company","Employer presentations & panels","Haas","career","Fall B · some earlier","Company sessions, panels, networking receptions and small-group chats introduce different employers and roles.","Compare teams, office locations, recruiting rhythms and work before applying.",S.cmg,"Fall 2026 internship company events ran Oct 26–Nov 19; employer-specific activity may begin earlier."),
+    op("speaker-series","Evening speaker series","Haas / Berkeley","explore","Some Tuesday evenings · illustrative","Attend a speaker series, industry panel or leadership conversation after the academic day has ended. Choose sessions relevant to your interests or try a topic outside your field.","Learn directly from practitioners and researchers, ask questions and meet students without giving up core class time.",S.groups,"Tuesday evening is a representative student-informed pattern, not a confirmed weekly event. Check Haas CampusGroups or the Berkeley campus events calendar for dates, registration and access."),
     op("trek","Company trek or office visit","Haas / Bay Area","career","Occasional · throughout fall","Professional clubs arrange visits to companies; an opportunity to see work settings and meet people outside campus.","Proximity to Bay Area employers makes some visits more accessible; choose visits that deepen your interests.",S.cmg,"Illustrative roughly monthly cadence from a student; events depend on club, capacity and scheduling."),
     op("social","Thursday social & cohort time","Haas","community","Often during class weeks","An example of the informal social gatherings students may choose after class.","Relationships develop through ordinary time together, not only professional networking.",S.studentLife,"Firsthand student pattern, not a guaranteed or mandatory weekly event."),
     op("lunch","Lunch with classmates in the courtyard","Haas","community","Most class weeks · flexible","Grab food at Café Think, sit in the courtyard, catch up with classmates or swap notes between core classes.","An informal moment to build connections across cohorts and career interests.",S.chou,"The courtyard is a campus setting; this is a self-directed activity, not a scheduled event."),
     op("lunch-company","Lunch employer event or coffee chat","Haas","career","Fall A · Fall B","Use lunch for an employer presentation, club speaker, coffee chat or a catch-up. CMG lists lunchtime windows for employer engagement.","Explore an employer while keeping some lunches free for friendships and rest.",S.cmg,"Timing depends on the event, company and your class schedule."),
-    op("story-salon","Story Salon","Haas","community","Monthly pattern · check student life","Student storytelling gatherings where classmates share personal experiences, often revealing sides of each other beyond academics and recruiting.","Listen to classmates' stories and build deeper community connections.",S.studentLife,"Haas MBA Student Life describes recurring Story Salons; next fall's schedule is not yet confirmed."),
+    op("story-salon","Story Salon","Haas","community","About monthly · Wednesday example","Student storytelling gatherings where classmates share personal experiences, often revealing sides of each other beyond academics and recruiting.","Listen to classmates' stories and build deeper community connections.",S.studentLife,"Story Salon is one possible Wednesday community event when held; Consumption Function or another social can occupy that slot in a different week. Monthly cadence is illustrative; dates vary."),
     op("botw","Bar of the Week (BOTW)","Haas / Berkeley","community","Often Thursday · optional","Informal social meetups at changing venues, a chance to catch up outside class.","Reconnect with classmates in a more relaxed setting; participation and drinking are entirely optional.",S.barOfWeek,"Historical Haas orientation reference and student experience; check MBAA or CampusGroups for the venue and timing."),
     op("affinity-event","Affinity club dinner or community event","Haas","community","Occasional · throughout fall","Student groups host cultural gatherings, celebrations, conversations, meals and peer support. Events depend on the group.","Explore your own communities or learn about classmates' cultural experiences; check who can attend.",S.clubs,"No specific date or membership assumed; check the event listing in CampusGroups."),
-    op("cf","Consumption Function","Haas","community","Monthly pattern · check student life","A recurring MBAA social gathering that brings classmates together across the program.","A chance to take a break and meet people outside your immediate circle.",S.studentLife,"Official description of the recurring tradition; date and venue vary."),
+    op("cf","Consumption Function","Haas","community","About monthly · Wednesday example","A recurring MBAA social gathering that brings classmates together across the program.","A chance to take a break and meet people outside your immediate circle.",S.studentLife,"An alternative to Story Salon on a Wednesday community evening, not an additional event in the same sample week. Monthly pattern, dates and venues vary."),
     op("tech-week","San Francisco Tech Week","Bay Area","explore","Seasonal · 2026 example: early October","A citywide series of tech and startup events, founder panels, demos and networking sessions hosted across the Bay.","Explore industries, meet builders and learn from practitioners outside campus.",S.techWeek,"External organizer; 2027 dates, venues, eligibility and admission vary. Choose and register for individual events."),
     op("hike","Hike in the Berkeley Hills","Berkeley / Bay Area","rest","Weekends · flexible","Try Claremont Canyon for panoramic views over Berkeley and San Francisco Bay, or explore Tilden Regional Park’s trails.","Take a break from the classroom and explore the landscape with classmates or on your own.",S.hiking,"Claremont Canyon’s Stonewall-Panoramic trail is steep. Tilden is another option; check official trail maps, conditions and access."),
     op("club","Professional and affinity clubs","Haas","community","Early fall · ongoing","Explore student-run professional, cultural and interest groups; meet people who share or challenge your interests.","Try a few before deciding where to spend your time.",S.clubs),
@@ -405,8 +406,8 @@ const CONTENT = (() => {
       "Cohort dinner, coffee with friends and a weekend outdoors help break up the intensity.",
       "Firm events and case practice can crowd out other opportunities. A quieter evening is sometimes the best choice.",
       ["case","firm","coaching","company","coffee","trek","social"],
-      {"0-1":A("Consulting club lunch","case"),"1-3":A("Learn casing with peers","case"),"1-4":A("Alumni coffee chat","firm"),"2-1":A("Firm research & talk","firm"),"4-2":A("Resume / networking prep","coaching")},
-      {"0-1":A("Firm information session","firm"),"1-3":A("Peer case practice","case"),"1-4":A("Firm networking reception","firm"),"2-1":A("Office-specific coffee chat","firm"),"3-3":A("Behavioral mock","case"),"4-2":A("Applications & follow-ups","coaching"),"5-2":A("One practice block","case")}),
+      {"0-1":A("Consulting club lunch","case"),"1-3":A("Learn casing with peers","case"),"0-4":A("Alumni coffee chat","firm"),"2-1":A("Firm research & talk","firm"),"4-2":A("Resume / networking prep","coaching")},
+      {"0-1":A("Firm information session","firm"),"1-3":A("Peer case practice","case"),"0-4":A("Firm networking reception","firm"),"2-1":A("Office-specific coffee chat","firm"),"3-3":A("Behavioral mock","case"),"4-2":A("Applications & follow-ups","coaching"),"5-2":A("One practice block","case")}),
     makePersona("product","The Product Builder","Turn curiosity into things people use.","Imagine a student exploring product management, technical PM or product strategy, who learns as much from practitioners and small builds as from interview prep.",
       ["Product","Technology / AI","Hands-on projects"],["product","strategy"],["tech","finance","health","consumer","mobility"],["advance","switch","learn","build"],["projects","companies","learning","network"],["travel","outdoors","friends"],
       "Explore Product, Tech and AI communities; map target roles, talk with second-years and shape your product stories.",
@@ -414,8 +415,8 @@ const CONTENT = (() => {
       "A Bay Area meetup, a BART trip into SF or a hike can be as meaningful as one more application.",
       "Tech hiring is not one single timeline; balance structured employer activity with self-directed networking and learning.",
       ["product","productprep","trek","build","sf","coffee","campus"],
-      {"0-1":A("Product club lunch","product"),"1-3":A("Map target PM roles","coaching"),"1-4":A("SF tech meetup","sf","explore"),"2-1":A("AI or product talk","product"),"4-2":A("Small prototype sprint","build","explore")},
-      {"0-1":A("PM peer lunch","product"),"1-3":A("Product interview mock","productprep"),"1-4":A("SF tech community event","sf","explore"),"2-1":A("Employer product panel","company"),"3-3":A("Applications / stories","productprep"),"4-2":A("Company trek if offered","trek"),"5-2":A("Build or explore","build","explore")}),
+      {"0-1":A("Product club lunch","product"),"1-3":A("Map target PM roles","coaching"),"0-4":A("SF tech meetup","sf","explore"),"2-1":A("AI or product talk","product"),"4-2":A("Small prototype sprint","build","explore")},
+      {"0-1":A("PM peer lunch","product"),"1-3":A("Product interview mock","productprep"),"0-4":A("SF tech community event","sf","explore"),"2-1":A("Employer product panel","company"),"3-3":A("Applications / stories","productprep"),"4-2":A("Company trek if offered","trek"),"5-2":A("Build or explore","build","explore")}),
     makePersona("strategist","The Corporate Strategist","Understand how businesses make big choices.","Imagine a student comparing strategy, operations and corporate development roles across industries, using conversations and business cases to learn what those teams actually do.",
       ["Corporate strategy","Operations","Business cases"],["strategy","leadership"],["tech","finance","consumer","health","mobility"],["switch","advance","learn"],["companies","network","case"],["food","travel","friends"],
       "Compare roles across industries, meet alumni and clarify which strategic problems interest you.",
@@ -423,8 +424,8 @@ const CONTENT = (() => {
       "Take a campus talk outside business and leave space for weekends with friends.",
       "Corporate strategy teams hire on different cycles; avoid assuming every role follows consulting recruiting.",
       ["strategy","coaching","company","coffee","campus"],
-      {"0-1":A("Corporate career chat","strategy"),"1-3":A("Compare target industries","strategy"),"1-4":A("Alumni coffee chat","coffee"),"2-1":A("Industry panel","company"),"4-2":A("Research a company","strategy")},
-      {"0-1":A("Strategy role coffee chat","strategy"),"1-3":A("Business-case practice","strategy"),"1-4":A("Company networking event","company"),"2-1":A("Sector panel","company"),"3-3":A("Target-company research","strategy"),"4-2":A("Applications or applied project","coaching")}),
+      {"0-1":A("Corporate career chat","strategy"),"1-3":A("Compare target industries","strategy"),"0-4":A("Alumni coffee chat","coffee"),"2-1":A("Industry panel","company"),"4-2":A("Research a company","strategy")},
+      {"0-1":A("Strategy role coffee chat","strategy"),"1-3":A("Business-case practice","strategy"),"0-4":A("Company networking event","company"),"2-1":A("Sector panel","company"),"3-3":A("Target-company research","strategy"),"4-2":A("Applications or applied project","coaching")}),
     makePersona("leader","The Business Leader","Develop your range as a leader.","Imagine a student pursuing general management, leadership development or operations who wants cross-functional responsibility and more experience leading diverse teams.",
       ["General management","LDP","Leadership"],["leadership","strategy"],["consumer","tech","mobility","health","finance"],["advance","switch","learn"],["lead","companies","network","projects"],["friends","sports","family"],
       "Explore leadership programs and operations, learn from classmates and consider what management settings suit you.",
@@ -432,8 +433,8 @@ const CONTENT = (() => {
       "A regular workout and time with family or cohort friends help sustain the semester.",
       "Some leadership programs recruit early and others differently; check employers rather than assuming one calendar.",
       ["leader","company","coaching","club","coffee","electives"],
-      {"0-1":A("Leadership conversation","leader"),"1-3":A("Review LDP roles","leader"),"1-4":A("Club or cohort activity","club","community"),"2-1":A("Operations speaker","leader"),"4-2":A("Career coach: leadership story","coaching")},
-      {"0-1":A("Employer leadership panel","company"),"1-3":A("Leadership story practice","leader"),"1-4":A("Program coffee chat","coffee"),"2-1":A("Operations company chat","leader"),"3-3":A("LDP applications if open","leader"),"4-2":A("Team project / elective research","electives","academic")}),
+      {"0-1":A("Leadership conversation","leader"),"1-3":A("Review LDP roles","leader"),"0-4":A("Club or cohort activity","club","community"),"2-1":A("Operations speaker","leader"),"4-2":A("Career coach: leadership story","coaching")},
+      {"0-1":A("Employer leadership panel","company"),"1-3":A("Leadership story practice","leader"),"0-4":A("Program coffee chat","coffee"),"2-1":A("Operations company chat","leader"),"3-3":A("LDP applications if open","leader"),"4-2":A("Team project / elective research","electives","academic")}),
     makePersona("commercial","The Commercial Explorer","Decode customers, markets and brands.","Imagine a student exploring marketing, go-to-market, growth or partnerships, combining customer understanding with commercial experimentation.",
       ["Marketing / GTM","Customer insights","Partnerships"],["commercial","product"],["consumer","tech","media","finance","health"],["switch","advance","learn"],["companies","projects","network","case"],["food","art","travel"],
       "Join marketing conversations, talk with people in brand and GTM roles, and explore industries you might enjoy.",
@@ -441,8 +442,8 @@ const CONTENT = (() => {
       "Local restaurants, culture and neighborhood walks provide both personal enjoyment and new perspectives.",
       "Marketing and GTM roles differ by industry; focus on the actual work, not only the role title.",
       ["marketing","company","coffee","trek","customer","city"],
-      {"0-1":A("Marketing club lunch","marketing"),"1-3":A("Explore brand and GTM roles","marketing"),"1-4":A("Consumer industry chat","coffee"),"2-1":A("Customer insights panel","marketing"),"4-2":A("Company visit if offered","trek")},
-      {"0-1":A("Marketing speaker lunch","marketing"),"1-3":A("Commercial case practice","marketing"),"1-4":A("Employer networking event","company"),"2-1":A("Customer research chat","customer","explore"),"3-3":A("GTM interview stories","marketing"),"4-2":A("Case competition / project","marketing")}),
+      {"0-1":A("Marketing club lunch","marketing"),"1-3":A("Explore brand and GTM roles","marketing"),"0-4":A("Consumer industry chat","coffee"),"2-1":A("Customer insights panel","marketing"),"4-2":A("Company visit if offered","trek")},
+      {"0-1":A("Marketing speaker lunch","marketing"),"1-3":A("Commercial case practice","marketing"),"0-4":A("Employer networking event","company"),"2-1":A("Customer research chat","customer","explore"),"3-3":A("GTM interview stories","marketing"),"4-2":A("Case competition / project","marketing")}),
     makePersona("finance","The Finance Professional","Build financial fluency and relationships.","Imagine an investment-banking-focused career switcher who learns the technical foundations, builds banker relationships and explores coverage groups. Corporate finance paths may look different.",
       ["Investment banking","Finance","Technical prep"],["banking"],["finance","tech","health","climate"],["switch","advance","learn"],["network","case","companies"],["family","friends","sports"],
       "Start bank research and relationship-building early. Join finance peers and build accounting and valuation fluency.",
@@ -450,8 +451,8 @@ const CONTENT = (() => {
       "Protect a few meals with friends and family calls; practice is intense enough without filling every evening.",
       "Banking technical drills are not consulting cases; regular feedback, networking and core work compete for time.",
       ["bank","technical","invest","coaching","coffee","company","trek"],
-      {"0-1":A("Finance club / bank research","bank"),"1-3":A("Accounting fundamentals","technical"),"1-4":A("Banker or second-year chat","bank"),"2-1":A("Bank coverage research","bank"),"4-2":A("Technical peer practice","technical")},
-      {"0-1":A("Bank presentation","bank"),"1-3":A("Valuation technical drills","technical"),"1-4":A("Banker chat & follow-up","bank"),"2-1":A("Firm or coverage-group chat","bank"),"3-3":A("Behavioral / technical mock","technical"),"4-2":A("Peer-led mock interview","technical"),"5-2":A("One technical prep block","technical")}),
+      {"0-1":A("Finance club / bank research","bank"),"1-3":A("Accounting fundamentals","technical"),"0-4":A("Banker or second-year chat","bank"),"2-1":A("Bank coverage research","bank"),"4-2":A("Technical peer practice","technical")},
+      {"0-1":A("Bank presentation","bank"),"1-3":A("Valuation technical drills","technical"),"0-4":A("Banker chat & follow-up","bank"),"2-1":A("Firm or coverage-group chat","bank"),"3-3":A("Behavioral / technical mock","technical"),"4-2":A("Peer-led mock interview","technical"),"5-2":A("One technical prep block","technical")}),
     makePersona("investor","The Investor","Learn how capital finds opportunity.","Imagine a student curious about VC, PE or public-market investing who researches companies, talks with founders and develops investment judgment.",
       ["VC / PE","Investment management","Research"],["investing"],["finance","tech","climate","health","consumer"],["advance","switch","learn","build"],["network","projects","learning","companies"],["food","travel","friends"],
       "Explore investment, finance and VC communities; meet people and compare how investing roles differ.",
@@ -459,8 +460,8 @@ const CONTENT = (() => {
       "A founder meetup can be motivating, but unstructured time with classmates also matters.",
       "VC, PE and investment management are distinct; this example is exploratory, not a standardized recruitment schedule.",
       ["invest","founder","coffee","ehub","sf"],
-      {"0-1":A("Investment club lunch","invest"),"1-3":A("Research an investment theme","invest"),"1-4":A("Founder meetup","founder","explore"),"2-1":A("Alumni investor chat","coffee"),"4-2":A("Read a company pitch","invest")},
-      {"0-1":A("Investment club discussion","invest"),"1-3":A("Draft investment memo","invest"),"1-4":A("Founder / VC meetup","founder","explore"),"2-1":A("Investor coffee chat","coffee"),"3-3":A("Pitch feedback with peers","invest"),"4-2":A("Campus demo or thesis research","ehub","explore")}),
+      {"0-1":A("Investment club lunch","invest"),"1-3":A("Research an investment theme","invest"),"0-4":A("Founder meetup","founder","explore"),"2-1":A("Alumni investor chat","coffee"),"4-2":A("Read a company pitch","invest")},
+      {"0-1":A("Investment club discussion","invest"),"1-3":A("Draft investment memo","invest"),"0-4":A("Founder / VC meetup","founder","explore"),"2-1":A("Investor coffee chat","coffee"),"3-3":A("Pitch feedback with peers","invest"),"4-2":A("Campus demo or thesis research","ehub","explore")}),
     makePersona("founder","The Entrepreneur","Find people, test a problem, build.","Imagine a student exploring founding or startup operations. Instead of following a single recruiting track, they use Berkeley's wider ecosystem to find collaborators and test a small idea.",
       ["Entrepreneurship","Startups","Customer discovery"],["founding","product"],["tech","climate","health","finance","consumer","social"],["build","learn","impact","explore"],["build","projects","network","learning"],["travel","outdoors","friends"],
       "Explore the entrepreneurship ecosystem, join founder communities and look for collaborators or problems to investigate.",
@@ -468,8 +469,8 @@ const CONTENT = (() => {
       "Time outside school often sparks new problems to investigate; leave space for friends, recovery and curiosity.",
       "Building takes focus. Choose small experiments instead of trying every accelerator, event and class at once.",
       ["ehub","customer","launch","founder","build","sf","campus"],
-      {"0-1":A("Entrepreneur club lunch","founder","explore"),"1-3":A("Explore potential problems","customer","explore"),"1-4":A("Meet possible cofounders","ehub","explore"),"2-1":A("Campus founder talk","ehub","explore"),"4-2":A("Customer interview","customer","explore")},
-      {"0-1":A("Founder working lunch","founder","explore"),"1-3":A("Customer interview","customer","explore"),"1-4":A("Cofounder meetup","ehub","explore"),"2-1":A("eHub visit","ehub","explore"),"3-3":A("Explore LAUNCH team","launch","explore"),"4-2":A("Prototype sprint","build","explore"),"5-2":A("Project working session","build","explore")}),
+      {"0-1":A("Entrepreneur club lunch","founder","explore"),"1-3":A("Explore potential problems","customer","explore"),"0-4":A("Meet possible cofounders","ehub","explore"),"2-1":A("Campus founder talk","ehub","explore"),"4-2":A("Customer interview","customer","explore")},
+      {"0-1":A("Founder working lunch","founder","explore"),"1-3":A("Customer interview","customer","explore"),"0-4":A("Cofounder meetup","ehub","explore"),"2-1":A("eHub visit","ehub","explore"),"3-3":A("Explore LAUNCH team","launch","explore"),"4-2":A("Prototype sprint","build","explore"),"5-2":A("Project working session","build","explore")}),
     makePersona("specialist","The Domain Specialist","Go deep in the field you care about.","Imagine a student interested in climate, healthcare, education or social impact who sees business school as a way to connect a sector to other campus disciplines and communities.",
       ["Climate / health / impact","Interdisciplinary","Sector learning"],["domain","strategy","product","investing"],["climate","health","social","mobility"],["impact","learn","switch"],["learning","network","impact","projects"],["outdoors","art","friends"],
       "Explore sector-oriented clubs and campus talks; meet people from other disciplines. Learn how different job functions fit within the sector.",
@@ -477,8 +478,8 @@ const CONTENT = (() => {
       "Make room for outdoor, cultural or community activities that are meaningful beyond your professional focus.",
       "Many opportunities have registration or eligibility constraints; explore options without assuming access to every class or lab.",
       ["sector","campus","electives","coffee","build","club","outdoors"],
-      {"0-1":A("Climate / health club lunch","sector"),"1-3":A("Map sector career paths","sector"),"1-4":A("Campus interdisciplinary talk","campus","explore"),"2-1":A("Sector alumni chat","coffee"),"4-2":A("Explore a lab or campus event","campus","explore")},
-      {"0-1":A("Sector speaker lunch","sector"),"1-3":A("Applied project research","build","explore"),"1-4":A("Sector networking event","sector"),"2-1":A("Campus lab talk","campus","explore"),"3-3":A("Spring elective research","electives","academic"),"4-2":A("Conference / company visit","sector")}),
+      {"0-1":A("Climate / health club lunch","sector"),"1-3":A("Map sector career paths","sector"),"0-4":A("Sector club / alumni meetup","sector"),"2-1":A("Sector alumni chat","coffee"),"4-2":A("Explore a lab or campus event","campus","explore")},
+      {"0-1":A("Sector speaker lunch","sector"),"1-3":A("Applied project research","build","explore"),"0-4":A("Sector networking event","sector"),"2-1":A("Campus lab talk","campus","explore"),"3-3":A("Spring elective research","electives","academic"),"4-2":A("Conference / company visit","sector")}),
     makePersona("explorer","The Open Explorer","Give yourself permission to discover.","Imagine a student with several possible paths who wants to experience the MBA before deciding what comes next. The goal is not to choose a label immediately.",
       ["Exploration","Community","Multiple paths"],[],["tech","consumer","climate","health","finance","social","media","mobility"],["explore","learn","community","switch"],["learning","companies","network","lead","impact"],["food","outdoors","art","sports","travel","friends","family"],
       "Try a few clubs, meet classmates with different careers and discover places outside Haas. Reflect on which conversations energize you.",
@@ -486,17 +487,17 @@ const CONTENT = (() => {
       "Spend a free afternoon in Berkeley, join a cohort meal, call home or take a trip into SF.",
       "Exploration is valuable, but time is limited. Choose a handful of experiments and make room for reflection.",
       ["club","coffee","campus","city","affinity","reflect","electives","outdoors"],
-      {"0-1":A("Try a new club lunch","club","community"),"1-3":A("Explore two possible roles","coaching"),"1-4":A("Campus event / quiet night","campus","explore"),"2-1":A("Coffee with a classmate","coffee"),"4-2":A("Explore Berkeley","city","explore")},
-      {"0-1":A("Return to a favorite club","club","community"),"1-3":A("Compare two career paths","reflect","community"),"1-4":A("Talk outside your industry","coffee"),"2-1":A("Campus speaker","campus","explore"),"3-3":A("Elective discovery","electives","academic"),"4-2":A("Reflect and follow up","reflect","community")})
+      {"0-1":A("Try a new club lunch","club","community"),"1-3":A("Explore two possible roles","coaching"),"0-4":A("Try a club / quiet night","club","community"),"2-1":A("Coffee with a classmate","coffee"),"4-2":A("Explore Berkeley","city","explore")},
+      {"0-1":A("Return to a favorite club","club","community"),"1-3":A("Compare two career paths","reflect","community"),"0-4":A("Talk outside your industry","coffee"),"2-1":A("Campus speaker","campus","explore"),"3-3":A("Elective discovery","electives","academic"),"4-2":A("Reflect and follow up","reflect","community")})
   ];
   const days=["Mon","Tue","Wed","Thu","Fri","Sat","Sun"];
   const periods=["Morning","Lunch","Afternoon","After class","Evening"];
   const base = [
-    [A("Core classes","core","academic"),A("Courtyard / cohort lunch","lunch","community"),A("Core classes","core","academic"),A("Study team / coursework","study","academic"),A("Personal time","outdoors","rest")],
-    [A("Core classes","core","academic"),A("Lunch / study group","study","academic"),A("Core classes","core","academic"),A("Career preparation","coaching"),A("Optional Bay Area meetup","sf","explore")],
-    [A("Core classes","core","academic"),A("Coffee chat over lunch","coffee"),A("Core classes","core","academic"),A("Reading / assignments","library","academic"),A("Story Salon if held / free","story-salon","community")],
-    [A("Core classes","core","academic"),A("Employer talk or lunch","lunch-company"),A("Core classes","core","academic"),A("Optional club / speaker event","company"),A("Bar of the Week (optional)","botw","community")],
-    [A("Coffee chat or flexible time","coffee"),A("Lunch with classmates","lunch","community"),A("Possible trek / project","trek"),A("Open time","outdoors","rest"),A("Affinity dinner if held / rest","affinity-event","community")],
+    [A("Core classes","core","academic"),A("Courtyard / cohort lunch","lunch","community"),A("Core classes","core","academic"),A("Study team / coursework","study","academic"),A("Club / industry meetup or SF","club","community")],
+    [A("Core classes","core","academic"),A("Lunch / study group","study","academic"),A("Core classes","core","academic"),A("Career preparation","coaching"),A("Speaker series (optional)","speaker-series","explore")],
+    [A("Core classes","core","academic"),A("Coffee chat over lunch","coffee"),A("Core classes","core","academic"),A("Reading / assignments","library","academic"),A("Story Salon (monthly) / free","story-salon","community")],
+    [A("Core classes","core","academic"),A("Employer talk or lunch","lunch-company"),A("Core classes","core","academic"),A("Coursework / preparation","study","academic"),A("Bar of the Week (optional)","botw","community")],
+    [A("Coffee chat or flexible time","coffee"),A("Lunch with classmates","lunch","community"),A("Possible trek / project","trek"),A("Open time","outdoors","rest"),A("Free evening / personal time","outdoors","rest")],
     [A("Homework / course reading","study","academic"),A("Explore Berkeley or SF","city","explore"),A("Hike / friends / errands","hike","rest"),A("Group project / assignments","study","academic"),A("Dinner / social time","affinity","community")],
     [A("Homework / problem sets","study","academic"),A("Lunch / family calls","lunch","community"),A("Case reading / group prep","study","academic"),A("Prepare for the week","study","academic"),A("Free evening / rest","outdoors","rest")]
   ];
@@ -537,7 +538,7 @@ const CONTENT = (() => {
     club("soccer","Haas Soccer Club","Social","Meet classmates through soccer and movement.",cg+"soccer/home/",[],["sports","friends"]),
     club("golf","Haas Golf Club","Social","Explore golf and informal community connections.",cg+"hgc/about/",[],["sports","outdoors"]),
   ];
-  const eventIds=["story-salon","botw","cf","affinity-event","lunch","lunch-company","company","trek","tech-week","hike"];
+  const eventIds=["speaker-series","story-salon","botw","cf","affinity-event","lunch","lunch-company","company","trek","tech-week","hike"];
   const locations=[
     {id:"haas",region:"Berkeley",name:"Haas & O’Donnell Courtyard",area:"East Berkeley",address:"Haas School of Business, 2220 Piedmont Avenue, Berkeley, CA",source:S.visiting,lat:37.8714,lon:-122.2530,photo:"courtyard",opps:["core","study","lunch","lunch-company","story-salon","cf","affinity-event","company","coaching","club"],note:"Campus reference point for classes, courtyard lunches, Chou Hall study rooms and campus activities. Specific event rooms vary."},
     {id:"doe",region:"Berkeley",name:"Doe Library",area:"UC Berkeley campus",address:"Doe Library, UC Berkeley, Berkeley, CA",source:S.doe,lat:37.8723,lon:-122.2596,photo:"doe",opps:["library"],note:"Quiet study and research; Long Business Library is a separate library near Haas."},
@@ -651,7 +652,7 @@ const CONTENT = (() => {
   const experienceResources={
     arrival:["bio-webinars","bio-arrival","intl-contact"],orientation:["first50","bio-arrival","ambassador-panel"],
     core:["curriculum","campus-visit"],study:["study-rooms","library-guide"],library:["library-guide"],electives:["curriculum"],
-    coaching:["career-panel","recruiting"],coffee:["student-contact","career-podcasts"],company:["recruiting","career-panel"],trek:["tech-club","recruiting"],
+    coaching:["career-panel","recruiting"],coffee:["student-contact","career-podcasts"],company:["recruiting","career-panel"],"speaker-series":["campusgroups","campus-events","career-panel"],trek:["tech-club","recruiting"],
     social:["traditions","community-recordings"],lunch:["first50","traditions"],"lunch-company":["recruiting","career-panel"],
     "story-salon":["traditions","campusgroups"],botw:["campusgroups","traditions"],"affinity-event":["clubs-directory","community-recordings"],cf:["traditions","campusgroups"],
     "tech-week":["tech-week-guide","tech-club"],hike:["hiking-guide"],outdoors:["hiking-guide"],club:["clubs-directory","campusgroups"],
@@ -733,11 +734,10 @@ function createModel(data) {
     const overlay=p.overlays[phaseId]||{};
     return data.base.map((day,di)=>day.map((block,pi)=>{
       let shared=block;
-      if(di===2&&pi===4&&phaseId==="fall-b")shared={title:"Affinity gathering if held",category:"community",opportunity:"affinity-event"};
-      if(di===4&&pi===4&&phaseId==="fall-b")shared={title:"CF if held / dinner",category:"community",opportunity:"cf"};
-      // Protect both weekday core sessions even if content adds a conflicting overlay.
-      const coreSlot=di<4&&(pi===0||pi===2);
-      const custom=coreSlot?null:overlay[di+"-"+pi];
+      if(di===2&&pi===4&&phaseId==="fall-b")shared={title:"Consumption Function (monthly) / free",category:"community",opportunity:"cf"};
+      // Core sessions and the shared Tue–Fri evening rhythm cannot be overridden.
+      const fixedSlot=(di<4&&(pi===0||pi===2))||(di>=1&&di<=4&&pi===4);
+      const custom=fixedSlot?null:overlay[di+"-"+pi];
       return {...shared,...(custom||{}),day:di,period:pi,personalized:!!custom};
     }));
   }
@@ -746,7 +746,7 @@ function createModel(data) {
     let ids=phase?.opps||[];
     if(p&&["fall-a","fall-b"].includes(phaseId)){
       const custom=Object.values(p.overlays[phaseId]||{}).map(b=>b.opportunity);
-      ids=uniq([...custom,...p.opps,...ids,"lunch","lunch-company","story-salon","botw","affinity-event","cf","tech-week","hike","city"]);
+      ids=uniq([...custom,...p.opps,...ids,"lunch","lunch-company","speaker-series","story-salon","botw","affinity-event","cf","tech-week","hike","city"]);
     } else if(p) ids=uniq([...ids,"affinity"]);
     return ids.map(id=>opportunityById[id]).filter(Boolean);
   }
@@ -904,7 +904,7 @@ if(typeof module!=="undefined") module.exports=createModel;
   function weekPanel(p,phase){
     const w=M.week(p.id,phase.id);
     if(!w)return '<section class="week-panel" id="week"><div class="section-heading"><div><h2>Representative class weeks</h2><p class="muted small">This phase has a timeline overview, not a detailed week. Explore a Fall A or Fall B class week instead.</p></div><div class="actions">'+btn("See Fall A","phase","secondary small","","data-id=\"fall-a\"")+btn("See Fall B","phase","gold small","","data-id=\"fall-b\"")+'</div></div></section>';
-    return '<section class="week-panel" id="week"><div class="section-heading"><div><h2>A week in the life of '+esc(p.title.replace(/^The /,"the "))+'</h2><p class="muted small">'+esc(phase.label)+' · Example week · Click any block to explore the activity.</p></div><div class="actions">'+btn(phase.id==="fall-a"?"Compare Fall B":"Compare Fall A","phase","secondary small","calendar",'data-id="'+(phase.id==="fall-a"?"fall-b":"fall-a")+'" data-scroll-week="true"')+'</div></div><p class="intro">In both Fall A and Fall B, morning and afternoon core classes anchor Monday–Thursday. Lunch can be for club or recruiting events, coffee chats, classmates or study groups. After class, make time for prep, team work or speaker sessions; evenings are flexible for socializing, industry events or rest. Friday is more flexible, though classes or make-ups can occur. Weekends include homework, readings and group assignments alongside personal time. Blocks represent activities, not necessarily full periods or confirmed dates; workload, events and cohort schedules vary.</p><div class="legend">'+D.categories.map(c=>'<span class="legend-item"><i class="legend-swatch cat-'+c.id+'"></i>'+esc(c.label)+'</span>').join("")+'<span class="legend-item"><span class="personalized">Focus</span> Persona-specific choice</span></div><div class="week-grid" aria-label="Example weekly schedule">'+w.map((day,i)=>'<div class="day-col"><div class="day-head">'+D.days[i]+'</div>'+day.map(activityCell).join("")+'</div>').join("")+'</div><div class="callout" style="margin-top:15px;padding:12px;background:#f2f6f9;border-left:4px solid var(--gold);border-radius:5px"><strong>Real-life tradeoff</strong><p class="small" style="margin-top:4px">'+esc(p.tradeoff)+'</p></div></section>';
+    return '<section class="week-panel" id="week"><div class="section-heading"><div><h2>A week in the life of '+esc(p.title.replace(/^The /,"the "))+'</h2><p class="muted small">'+esc(phase.label)+' · Example week · Click any block to explore the activity.</p></div><div class="actions">'+btn(phase.id==="fall-a"?"Compare Fall B":"Compare Fall A","phase","secondary small","calendar",'data-id="'+(phase.id==="fall-a"?"fall-b":"fall-a")+'" data-scroll-week="true"')+'</div></div><p class="intro">Both terms have morning and afternoon core classes Monday–Thursday. Lunch and after class leave room for recruiting, study groups, and prep. Evening rhythm: Monday clubs, industry or SF; Tuesday optional speaker series; Wednesday one community event if held (Story Salon or Consumption Function, each roughly monthly), otherwise free; Thursday optional Bar of the Week; Friday free. Weekends include homework and group assignments. This is an illustrative rhythm, not confirmed dates; Friday daytime is flexible and classes or make-ups may occur.</p><div class="legend">'+D.categories.map(c=>'<span class="legend-item"><i class="legend-swatch cat-'+c.id+'"></i>'+esc(c.label)+'</span>').join("")+'<span class="legend-item"><span class="personalized">Focus</span> Persona-specific choice</span></div><div class="week-grid" aria-label="Example weekly schedule">'+w.map((day,i)=>'<div class="day-col"><div class="day-head">'+D.days[i]+'</div>'+day.map(activityCell).join("")+'</div>').join("")+'</div><div class="callout" style="margin-top:15px;padding:12px;background:#f2f6f9;border-left:4px solid var(--gold);border-radius:5px"><strong>Real-life tradeoff</strong><p class="small" style="margin-top:4px">'+esc(p.tradeoff)+'</p></div></section>';
   }
   function photoById(kind){
     const p=EMBEDDED_PHOTO_CREDITS[kind];if(!p)return "";

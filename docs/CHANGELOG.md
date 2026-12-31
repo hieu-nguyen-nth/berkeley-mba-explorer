@@ -1,5 +1,9 @@
 # Changelog
 
+## Evening rhythm refinement
+- Monday evenings vary by persona; Tuesday is an optional evening speaker series, Wednesday alternates monthly Story Salon or Consumption Function examples, Thursday is optional Bar of the Week, and Friday evening is free. Wednesday activities are alternatives, not weekly commitments.
+- Moved industry/networking overlays to Monday evening and reserved after-class time for coursework or preparation. Added a speaker series experience and linked official event listings.
+
 ## Fall A/B calendar correction
 - Protect both morning and afternoon core classes Monday–Thursday across all 20 representative weeks. Add separate after-class time for study, career preparation and speakers; preserve flexible lunch and evening activities.
 - Include explicit Saturday and Sunday homework, reading and group-project time, while leaving room for personal commitments.

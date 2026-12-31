@@ -25,7 +25,7 @@ Research combines Haas employment/class data, GMAC candidate research, MBA stude
 | Fragmented discovery and competing time demands | Shared academic anchors, distinctive professional work and personal/social time; bookmarks, anonymous device-local resume, optional milestones. | Return continuity, perceived usefulness and realistic expectations. |
 | Unknown access and privacy concerns | Source-linked pages, illustrative/historical labels and access notes; no account, sensitive data entry, or mandatory onboarding. | Users know what is directional vs. official and how to investigate further. |
 
-**Scope:** 10 personas, 6 phase views, 20 representative class weeks, 52 linked experiences, 30 clubs, 14 map locations, 11 regional trip ideas and 31 curated official resources. No live calendar, exact future event dates, individual schedules, backend, accounts or predictive recruiting claims. [Product/system requirements with acceptance criteria](docs/REQUIREMENTS.md) · [User journey and sample weeks](docs/JOURNEY.md).
+**Scope:** 10 personas, 6 phase views, 20 representative class weeks, 53 linked experiences, 30 clubs, 14 map locations, 11 regional trip ideas and 31 curated official resources. No live calendar, exact future event dates, individual schedules, backend, accounts or predictive recruiting claims. [Product/system requirements with acceptance criteria](docs/REQUIREMENTS.md) · [User journey and sample weeks](docs/JOURNEY.md).
 
 ## Try the prototype
 

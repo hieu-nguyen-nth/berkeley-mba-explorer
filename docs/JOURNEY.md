@@ -67,12 +67,12 @@ Illustrative mid-semester rhythm, corrected using current first-year student obs
 | Morning | 🎓 Core | 🎓 Core | 🎓 Core | 🎓 Core | 🧭 Coffee chat / flexible | 🎓 Homework / readings | 🎓 Homework / problem sets |
 | Lunch | 🧭 Club lunch | 🎓 Lunch / study group | 🧭 Speaker / chat | 🧭 Employer talk or lunch | 🌿 Cohort lunch | 🌿 Explore Berkeley / SF | 🌿 Lunch / family calls |
 | Afternoon | 🎓 Core | 🎓 Core | 🎓 Core | 🎓 Core | 🧭 Trek / project | 🌿 Hike / friends or persona focus | 🎓 Case reading / group prep |
-| After class / late afternoon | 🎓 Study team | 🧭 Career prep | 🎓 Coursework | 🧭 Optional club / speaker | 🌿 Flexible time | 🎓 Group project / assignments | 🎓 Prepare for week |
-| Evening | 🌿 Free | 🧭 Industry event / free | 🌿 Story Salon / affinity gathering if held | 🌿 Haas social | 🌿 Dinner / free | 🌿 Dinner / social | 🌿 Free / rest |
+| After class / late afternoon | 🎓 Study team | 🧭 Career prep | 🎓 Coursework | 🎓 Coursework / preparation | 🌿 Flexible time | 🎓 Group project / assignments | 🎓 Prepare for week |
+| Evening | 🧭 Industry club / social / SF | 🧭 Optional speaker series | 🌿 Story Salon or Consumption Function (when held) | 🌿 Bar of the Week (optional) | 🌿 Free | 🌿 Dinner / social | 🌿 Free / rest |
 
 🎓 Academic · 🧭 Career, clubs & exploration · 🌿 Personal and community. Blocks are illustrative activity windows, not full-period commitments; Friday may have classes or make-ups. Homework, reading, assignments and group work vary with deadlines.
 
-**Cadence:** classes and study teams; lunches with classmates, company sessions or coffee chats; repeated career prep; optional Thursday socials including Bar of the Week; occasional treks (roughly monthly in the student observation), affinity dinners, Story Salon and Consumption Function. Keep protected personal and recovery time. [Haas Student Life](https://haas.berkeley.edu/mba/student-life-leadership-development/) · [CMG recruiting](https://haas.berkeley.edu/cmg/recruiting/) · [Haas group study rooms](https://haas.berkeley.edu/events-space-management/how-to-book-spaces/). All timings are representative, not scheduled for Fall 2027.
+**Cadence:** classes and study teams; lunches with classmates, company sessions or coffee chats; repeated career prep; optional Monday industry or club events and Tuesday evening speaker series; Wednesday community nights rotate between Story Salon and Consumption Function (each roughly monthly, otherwise free); optional Thursday Bar of the Week; Friday evening free; occasional treks and affinity dinners. The calendar shows one Wednesday community event as an example, not two simultaneous or weekly events. Keep protected personal and recovery time. [Haas Student Life](https://haas.berkeley.edu/mba/student-life-leadership-development/) · [CMG recruiting](https://haas.berkeley.edu/cmg/recruiting/) · [Haas group study rooms](https://haas.berkeley.edu/events-space-management/how-to-book-spaces/). All timings are representative, not scheduled for Fall 2027.
 
 ### Persona-specific overlays
 
@@ -96,7 +96,7 @@ Illustrative mid-semester rhythm, corrected using current first-year student obs
 | Flexible block | Consulting | Investment banking | Product | Entrepreneurship |
 |---|---|---|---|---|
 | Tue after class | Peer case practice | Valuation drills | Product interview prep | Customer interview |
-| Tue evening | Firm reception / coffee chat | Banker chat + follow-up | SF tech meetup | Cofounder meetup |
+| Mon evening | Firm reception / coffee chat | Banker chat + follow-up | SF tech meetup | Cofounder meetup |
 | Wed midday | Firm presentation | Bank presentation | Product club lunch | eHub visit |
 | Fri afternoon | Mock case or application | Technical mock with second-year | Company trek if offered | Prototype sprint |
 | Weekend | Homework + case practice + friends | Homework + technical prep + rest | Homework + build or explore | Homework + project work + personal time |
@@ -118,4 +118,4 @@ Illustrative mid-semester rhythm, corrected using current first-year student obs
 - **SF and farther afield:** browse authentic experiences grouped by Berkeley/East Bay, San Francisco, South Bay and North Bay. Include waterfront and food markets, Mission District, Golden Gate Park, seasonal music festivals and Lands End; Google public visitor experience in Mountain View, San Jose food neighborhoods (including Little Saigon), and Napa day trips. Link maps, practical access, source pages and photo credits. These are ideas to fit around real life, not itinerary obligations or a directory of live events.
 - **Visual policy:** use real, attributed photographs from university, venue, tourism and park sources; mark historical events and sample locations accurately. No AI-generated photography. Use pixel icons when suitable photos are unavailable or too small; all embedded photos must be at least 1,000 × 540 pixels and visually appropriate. Local reference images are not automatically cleared for redistribution. The public build includes only separately verified, credited, hash-pinned licensed photos.
 
-**Evidence status:** academic anchors are historical dates; Thursday socials and trek cadence are first-semester student observations; weekly placements and persona overlays are hypotheses. Peer schools inform patterns, not Haas schedules. Validate cadence, access and tradeoffs with classmates in refinement.
+**Evidence status:** academic anchors are historical dates; Evening rhythm, monthly community events, and trek cadence are first-semester student observations; weekly placements and persona overlays are hypotheses. Peer schools inform patterns, not Haas schedules. Validate cadence, access and tradeoffs with classmates in refinement.

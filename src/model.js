@@ -62,11 +62,10 @@ function createModel(data) {
     const overlay=p.overlays[phaseId]||{};
     return data.base.map((day,di)=>day.map((block,pi)=>{
       let shared=block;
-      if(di===2&&pi===4&&phaseId==="fall-b")shared={title:"Affinity gathering if held",category:"community",opportunity:"affinity-event"};
-      if(di===4&&pi===4&&phaseId==="fall-b")shared={title:"CF if held / dinner",category:"community",opportunity:"cf"};
-      // Protect both weekday core sessions even if content adds a conflicting overlay.
-      const coreSlot=di<4&&(pi===0||pi===2);
-      const custom=coreSlot?null:overlay[di+"-"+pi];
+      if(di===2&&pi===4&&phaseId==="fall-b")shared={title:"Consumption Function (monthly) / free",category:"community",opportunity:"cf"};
+      // Core sessions and the shared Tue–Fri evening rhythm cannot be overridden.
+      const fixedSlot=(di<4&&(pi===0||pi===2))||(di>=1&&di<=4&&pi===4);
+      const custom=fixedSlot?null:overlay[di+"-"+pi];
       return {...shared,...(custom||{}),day:di,period:pi,personalized:!!custom};
     }));
   }
@@ -75,7 +74,7 @@ function createModel(data) {
     let ids=phase?.opps||[];
     if(p&&["fall-a","fall-b"].includes(phaseId)){
       const custom=Object.values(p.overlays[phaseId]||{}).map(b=>b.opportunity);
-      ids=uniq([...custom,...p.opps,...ids,"lunch","lunch-company","story-salon","botw","affinity-event","cf","tech-week","hike","city"]);
+      ids=uniq([...custom,...p.opps,...ids,"lunch","lunch-company","speaker-series","story-salon","botw","affinity-event","cf","tech-week","hike","city"]);
     } else if(p) ids=uniq([...ids,"affinity"]);
     return ids.map(id=>opportunityById[id]).filter(Boolean);
   }
