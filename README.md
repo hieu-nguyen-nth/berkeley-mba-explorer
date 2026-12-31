@@ -19,7 +19,7 @@ Research combines Haas employment/class data, GMAC candidate research, MBA stude
 
 | Pain point | Product response | What would validate it? |
 |---|---|---|
-| Hard to visualize daily life | Persona narratives, six semester phases, and representative Fall A/B weeks spanning classes, recruiting, lunch, social and rest. | Improved self-reported clarity and successful exploration within five minutes. |
+| Hard to visualize daily life | Persona narratives, six semester phases, and representative Fall A/B weeks with morning and afternoon core classes Mon–Thu, lunch and after-class activities, weekend coursework, and rest. | Improved self-reported clarity and successful exploration within five minutes. |
 | Uncertainty about career direction | Six optional interest questions with explainable, role-led weighted matching; freely compare multiple personas. | Students find a relatable path without being forced into a category. |
 | Hidden opportunities and unfamiliar campus/Bay Area | Click activities to discover their context, source, clubs, events, 14 mapped places and regional trip ideas. | Students discover at least one personally useful, unfamiliar opportunity. |
 | Fragmented discovery and competing time demands | Shared academic anchors, distinctive professional work and personal/social time; bookmarks, anonymous device-local resume, optional milestones. | Return continuity, perceived usefulness and realistic expectations. |

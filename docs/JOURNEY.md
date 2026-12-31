@@ -60,22 +60,23 @@ flowchart LR
 
 ### Representative week: shared baseline
 
-Illustrative mid-semester week, drawing on first-semester student observations and a [Haas student interview](https://www.gmac.com/resources/learners/business-programs/student-experience-roi/6-mba-students-reveal-what-its-like-studying-at-bschool) describing four class days, 2–4 hours/day, plus teams, recruiting and personal life.
+Illustrative mid-semester rhythm, corrected using current first-year student observations: both Fall A and Fall B usually have morning and afternoon core classes Monday–Thursday. Lunch, the after-class period, evenings and Friday provide flexibility. Weekend coursework is a meaningful part of the workload.
 
 | Time | Mon | Tue | Wed | Thu | Fri* | Sat | Sun |
 |---|---|---|---|---|---|---|---|
-| Morning | 🎓 Core | 🎓 Core | 🎓 Core | 🎓 Core | 🧭 Coffee chat / trek | 🌿 Hike / errands | 🌿 Rest |
-| Midday | 🧭 Club lunch | 🌿 Lunch with cohort | 🧭 Speaker / chat | 🧭 Company event or lunch | 🧭 Trek / project | 🌿 Explore SF / Berkeley | 🎓 Reading |
-| Afternoon | 🎓 Study team | 🧭 Career prep | 🎓 Coursework | 🧭 Career / club | 🌿 Flexible time | 🌿 Friends / personal time | 🎓 Prep for week |
-| Evening | 🌿 Free | 🧭 SF meetup or free | 🎓 Study / free | 🌿 Haas social | 🌿 Dinner / free | 🌿 Social / free | 🌿 Free |
+| Morning | 🎓 Core | 🎓 Core | 🎓 Core | 🎓 Core | 🧭 Coffee chat / flexible | 🎓 Homework / readings | 🎓 Homework / problem sets |
+| Lunch | 🧭 Club lunch | 🎓 Lunch / study group | 🧭 Speaker / chat | 🧭 Employer talk or lunch | 🌿 Cohort lunch | 🌿 Explore Berkeley / SF | 🌿 Lunch / family calls |
+| Afternoon | 🎓 Core | 🎓 Core | 🎓 Core | 🎓 Core | 🧭 Trek / project | 🌿 Hike / friends or persona focus | 🎓 Case reading / group prep |
+| After class / late afternoon | 🎓 Study team | 🧭 Career prep | 🎓 Coursework | 🧭 Optional club / speaker | 🌿 Flexible time | 🎓 Group project / assignments | 🎓 Prepare for week |
+| Evening | 🌿 Free | 🧭 Industry event / free | 🌿 Story Salon / affinity gathering if held | 🌿 Haas social | 🌿 Dinner / free | 🌿 Dinner / social | 🌿 Free / rest |
 
-🎓 Academic · 🧭 Career, clubs & exploration · 🌿 Personal and community. Blocks are illustrative, not full-day commitments; Friday may have classes or make-ups.
+🎓 Academic · 🧭 Career, clubs & exploration · 🌿 Personal and community. Blocks are illustrative activity windows, not full-period commitments; Friday may have classes or make-ups. Homework, reading, assignments and group work vary with deadlines.
 
 **Cadence:** classes and study teams; lunches with classmates, company sessions or coffee chats; repeated career prep; optional Thursday socials including Bar of the Week; occasional treks (roughly monthly in the student observation), affinity dinners, Story Salon and Consumption Function. Keep protected personal and recovery time. [Haas Student Life](https://haas.berkeley.edu/mba/student-life-leadership-development/) · [CMG recruiting](https://haas.berkeley.edu/cmg/recruiting/) · [Haas group study rooms](https://haas.berkeley.edu/events-space-management/how-to-book-spaces/). All timings are representative, not scheduled for Fall 2027.
 
 ### Persona-specific overlays
 
-**Replace** flexible blocks in the shared calendar; don’t stack every activity onto the baseline.
+**Replace** flexible blocks in the shared calendar; don’t stack every activity onto the baseline. Both weekday core sessions are protected; preparation and extracurricular activities happen at lunch, after class, in evenings, or on more flexible days.
 
 | Persona | Fall A: discover / prepare | Fall B: deepen / pursue | Illustrative recurring blocks and places |
 |---|---|---|---|
@@ -94,11 +95,11 @@ Illustrative mid-semester week, drawing on first-semester student observations a
 
 | Flexible block | Consulting | Investment banking | Product | Entrepreneurship |
 |---|---|---|---|---|
-| Tue afternoon | Peer case practice | Accounting/valuation drills | Product interview prep | Customer interview |
+| Tue after class | Peer case practice | Valuation drills | Product interview prep | Customer interview |
 | Tue evening | Firm reception / coffee chat | Banker chat + follow-up | SF tech meetup | Cofounder meetup |
 | Wed midday | Firm presentation | Bank presentation | Product club lunch | eHub visit |
 | Fri afternoon | Mock case or application | Technical mock with second-year | Company trek if offered | Prototype sprint |
-| Weekend | 1 practice block + friends/rest | 1 technical prep block + rest | Build or explore SF | Work session + personal time |
+| Weekend | Homework + case practice + friends | Homework + technical prep + rest | Homework + build or explore | Homework + project work + personal time |
 
 **International context:** settling in, affinity groups, family calls, budgeting, U.S. networking norms and employer hiring policies. Adapt the rhythm for students exploring global careers, returning home or prioritizing family; link to official advice. [Haas international student FAQ](https://mba.haas.berkeley.edu/student-life/international-students/frequently-asked-questions).
 

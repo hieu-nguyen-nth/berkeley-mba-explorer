@@ -1,5 +1,10 @@
 # Changelog
 
+## Fall A/B calendar correction
+- Protect both morning and afternoon core classes Monday–Thursday across all 20 representative weeks. Add separate after-class time for study, career preparation and speakers; preserve flexible lunch and evening activities.
+- Include explicit Saturday and Sunday homework, reading and group-project time, while leaving room for personal commitments.
+- Expand the uniform calendar to five daily periods and validate protected academic slots and weekend workload.
+
 ## Photo and resource discovery update
 - Expanded the public image allowlist from 4 to 15 reviewed, hash-pinned photographs. Photos appear on home, experiences, trips and mapped places; historical/contextual subjects are captioned. Icons remain for unverified or private event images.
 - Added 31 curated Haas/UC Berkeley resources, including recorded student and career panels, podcasts, pre-arrival webinars and visit/registration options. Search and filter by topic; show relevant resources in personas, club cards and experience details.

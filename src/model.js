@@ -62,9 +62,11 @@ function createModel(data) {
     const overlay=p.overlays[phaseId]||{};
     return data.base.map((day,di)=>day.map((block,pi)=>{
       let shared=block;
-      if(di===2&&pi===3&&phaseId==="fall-b")shared={title:"Affinity gathering if held",category:"community",opportunity:"affinity-event"};
-      if(di===4&&pi===3&&phaseId==="fall-b")shared={title:"CF if held / dinner",category:"community",opportunity:"cf"};
-      const custom=overlay[di+"-"+pi];
+      if(di===2&&pi===4&&phaseId==="fall-b")shared={title:"Affinity gathering if held",category:"community",opportunity:"affinity-event"};
+      if(di===4&&pi===4&&phaseId==="fall-b")shared={title:"CF if held / dinner",category:"community",opportunity:"cf"};
+      // Protect both weekday core sessions even if content adds a conflicting overlay.
+      const coreSlot=di<4&&(pi===0||pi===2);
+      const custom=coreSlot?null:overlay[di+"-"+pi];
       return {...shared,...(custom||{}),day:di,period:pi,personalized:!!custom};
     }));
   }

@@ -10,15 +10,37 @@ test("unique IDs and valid content references",()=>{
   }
   for(const p of data.phases) for(const id of p.opps) assert.ok(m.opportunityById[id],id);
 });
-test("all 20 sample weeks have 7x4 valid activities, preserve core and differ by phase",()=>{
+test("all 20 sample weeks have five daily periods, protected core sessions and weekend coursework",()=>{
   for(const p of data.personas){
     const a=m.week(p.id,"fall-a"),b=m.week(p.id,"fall-b");
     for(const w of [a,b]) {
-      assert.equal(w.length,7);assert.equal(w.flat().length,28);
+      assert.equal(w.length,7);
+      assert.equal(data.periods.length,5);
+      assert.ok(w.every(day=>day.length===data.periods.length));
+      assert.equal(w.flat().length,35);
       for(const block of w.flat()){assert.ok(m.opportunityById[block.opportunity],p.id+":"+block.opportunity);assert.ok(data.categories.some(c=>c.id===block.category));}
-      for(let day=0;day<4;day++)assert.equal(w[day][0].opportunity,"core");
+      for(let day=0;day<4;day++) for(const slot of [0,2]){
+        assert.equal(w[day][slot].opportunity,"core",p.id+" weekday core");
+        assert.equal(w[day][slot].category,"academic");
+        assert.equal(w[day][slot].personalized,false);
+      }
+      assert.equal(w.flat().filter(b=>b.opportunity==="core").length,8);
+      assert.ok(w.slice(0,4).some(day=>day[1].opportunity==="study"||day[3].opportunity==="study"));
+      for(const day of [5,6]){
+        assert.ok(w[day].filter(b=>b.category==="academic").length>=2,p.id+" weekend coursework");
+        assert.ok(w[day].some(b=>/homework/i.test(b.title)),p.id+" weekend homework");
+      }
       assert.ok(w.flat().filter(b=>b.category==="rest"||b.category==="community").length>=6);
       assert.ok(w.flat().some(b=>b.personalized));
+    }
+    for(const phaseId of ["fall-a","fall-b"]){
+      const week=m.week(p.id,phaseId);
+      for(const [slot,overlay] of Object.entries(p.overlays[phaseId])){
+        const [day,period]=slot.split("-").map(Number);
+        assert.ok(day>=0&&day<7&&period>=0&&period<5);
+        assert.ok(!(day<4&&[0,2].includes(period)),"persona overlays must not replace core classes");
+        assert.equal(week[day][period].title,overlay.title,"all persona overlays retained");
+      }
     }
     assert.notDeepEqual(a,b);assert.equal(m.week(p.id,"winter"),null);
     for(const phase of data.phases) assert.ok(m.relevant(p.id,phase.id).length>0);

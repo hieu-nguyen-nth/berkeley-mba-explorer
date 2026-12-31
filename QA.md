@@ -23,3 +23,6 @@
 **Photo/resource update:** 15 public photos meet the minimum dimensions and match their approved hashes; 31 curated resources have unique IDs, validated link fields and valid persona/club/experience references. The automated suite now has 12 passing tests.
 
 Browser walkthrough (public build): confirmed embedded images on home and trips, resource topic and text filtering, product-persona recordings, core activity photo and detail resources, and finance club recommendation changes.
+
+## Calendar correction
+- All 12 automated tests pass. Each of the 20 persona/phase weeks contains 35 blocks; eight protected Monday–Thursday core sessions and explicit homework on both weekend days. Every persona-specific overlay is verified in a valid flexible period. Public build still contains 15 licensed, hash-verified photos.
