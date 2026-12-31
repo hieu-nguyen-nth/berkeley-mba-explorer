@@ -234,7 +234,7 @@ const CONTENT = (() => {
   const base = [
     [A("Core classes","core","academic"),A("Courtyard / cohort lunch","lunch","community"),A("Core classes","core","academic"),A("Study team / coursework","study","academic"),A("Club / industry meetup or SF","club","community")],
     [A("Core classes","core","academic"),A("Lunch / study group","study","academic"),A("Core classes","core","academic"),A("Career preparation","coaching"),A("Speaker series (optional)","speaker-series","explore")],
-    [A("Core classes","core","academic"),A("Coffee chat over lunch","coffee"),A("Core classes","core","academic"),A("Reading / assignments","library","academic"),A("Story Salon (monthly) / free","story-salon","community")],
+    [A("Core classes","core","academic"),A("Coffee chat over lunch","coffee"),A("Core classes","core","academic"),A("Reading / assignments","library","academic"),A("Story Salon (monthly)","story-salon","community")],
     [A("Core classes","core","academic"),A("Employer talk or lunch","lunch-company"),A("Core classes","core","academic"),A("Coursework / preparation","study","academic"),A("Bar of the Week (optional)","botw","community")],
     [A("Coffee chat or flexible time","coffee"),A("Lunch with classmates","lunch","community"),A("Possible trek / project","trek"),A("Open time","outdoors","rest"),A("Free evening / personal time","outdoors","rest")],
     [A("Homework / course reading","study","academic"),A("Explore Berkeley or SF","city","explore"),A("Hike / friends / errands","hike","rest"),A("Group project / assignments","study","academic"),A("Dinner / social time","affinity","community")],

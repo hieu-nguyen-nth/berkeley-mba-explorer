@@ -62,7 +62,7 @@ function createModel(data) {
     const overlay=p.overlays[phaseId]||{};
     return data.base.map((day,di)=>day.map((block,pi)=>{
       let shared=block;
-      if(di===2&&pi===4&&phaseId==="fall-b")shared={title:"Consumption Function (monthly) / free",category:"community",opportunity:"cf"};
+      if(di===2&&pi===4&&phaseId==="fall-b")shared={title:"Consumption Function (monthly)",category:"community",opportunity:"cf"};
       // Core sessions and the shared Tue–Fri evening rhythm cannot be overridden.
       const fixedSlot=(di<4&&(pi===0||pi===2))||(di>=1&&di<=4&&pi===4);
       const custom=fixedSlot?null:overlay[di+"-"+pi];

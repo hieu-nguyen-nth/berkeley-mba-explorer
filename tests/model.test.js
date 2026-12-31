@@ -48,7 +48,7 @@ test("all 20 sample weeks have five daily periods, protected core sessions and w
       assert.ok(week[0][4].personalized,p.id+" Monday industry / social focus");
       assert.equal(week[1][4].opportunity,"speaker-series");
       assert.equal(week[2][4].opportunity,community);
-      assert.match(week[2][4].title,/monthly/);
+      assert.equal(week[2][4].title,community==="story-salon"?"Story Salon (monthly)":"Consumption Function (monthly)");
       assert.equal(week[3][4].opportunity,"botw");
       assert.equal(week[4][4].category,"rest");
       assert.equal(week[4][4].opportunity,"outdoors");
